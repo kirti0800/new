@@ -1,0 +1,72 @@
+﻿a<!DOCTYPE html>
+<html>
+<head>
+    <title>Frame Layout</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+        }
+
+        .container {
+            display: flex;
+            height: 100vh;
+        }
+
+        /* Left side (Frame 1 & 2) */
+        .left {
+            width: 30%;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .frame1, .frame2 {
+            flex: 1;
+            border: 2px solid black;
+            padding: 10px;
+        }
+
+        /* Right side (Frame 3 & 4) */
+        .frame3 {
+            width: 40%;
+            border: 2px solid black;
+            padding: 10px;
+        }
+
+        .frame4 {
+            width: 30%;
+            border: 2px solid black;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <div class="left">
+        <div class="frame1">
+            <h2>Frame 1</h2>
+            <p>Contents of Frame 1</p>
+        </div>
+
+        <div class="frame2">
+            <h2>Frame 2</h2>
+            <p>Contents of Frame 2</p>
+        </div>
+    </div>
+
+    <div class="frame3">
+        <h2>Frame 3</h2>
+        <p>Contents of Frame 3</p>
+    </div>
+
+    <div class="frame4">
+        <h2>Frame 4</h2>
+        <p>Contents of Frame 4</p>
+    </div>
+
+</div>
+
+</body>
+</html>
